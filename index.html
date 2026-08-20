@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Schiffs-Designer</title>
+    <!-- Zuverlässige CDNs für Three.js und Cannon.js -->
+    <script src="https://cloudflare.com"></script>
+    <script src="https://cloudflare.com"></script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html { width: 100%; height: 100%; overflow: hidden; background-color: #aaccff; font-family: sans-serif; }
+        #ui { position: absolute; top: 20px; left: 20px; color: white; background: rgba(0, 0, 0, 0.7); padding: 15px 25px; border-radius: 8px; pointer-events: none; z-index: 100; font-size: 16px; line-height: 1.4; }
+    </style>
+</head>
+<body>
+
+    <div id="ui">
+        <strong>Status:</strong> <span id="ship-type">Lädt...</span><br>
+        <strong>Steuerung:</strong> W, A, S, D zum Fahren<br>
+        <strong>Aktion:</strong> F = Schiff anzünden | Leertaste halten = Zeitlupe beim Sinken<br>
+        <strong>Ziel:</strong> Ramme den grauen Felsen!
+    </div>
+
+    <!-- Das JS-Skript als Modul einbinden, um CORS-Blockaden zu minimieren -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
